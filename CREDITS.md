@@ -3,10 +3,10 @@
 ## Текстуры реалистичной Земли
 
 - **Автор:** Solar System Scope — https://www.solarsystemscope.com/textures/
-- **Исходные файлы:** `8k_earth_daymap.jpg`, `8k_earth_nightmap.jpg`, `8k_earth_clouds.jpg`.
+- **Исходные файлы:** `8k_earth_daymap.jpg`, `8k_earth_nightmap.jpg`, `8k_earth_clouds.jpg`, `8k_earth_normal_map.tif`, `8k_earth_specular_map.tif`.
 - **Лицензия:** Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
-- **Изменения:** изображения уменьшены до 2048 × 1024 пикселей и сохранены в оптимизированном JPEG; яркость ночной текстуры незначительно повышена для читаемости на мобильных экранах.
-- **Локальные файлы:** `web-src/assets/earth-daymap.jpg`, `web-src/assets/earth-nightmap.jpg`, `web-src/assets/earth-clouds.jpg`.
+- **Изменения:** дневная и ночная поверхности сохранены в 8192 × 4096 для устройств с достаточной памятью; подготовлены мобильные версии 4096 × 2048. Облака и карта нормалей оптимизированы до 4096 × 2048; из карты отражения создана карта шероховатости 2048 × 1024, чтобы океан и суша по-разному отражали свет. Цвет ночной подсветки настраивается шейдером.
+- **Локальные файлы:** `web-src/assets/earth-daymap-hd.jpg`, `earth-nightmap-hd.jpg`, `earth-daymap.jpg`, `earth-nightmap.jpg`, `earth-clouds.jpg`, `earth-normal.jpg`, `earth-roughness.jpg`.
 
 Атрибуция также доступна в приложении: **Профиль → сведения под номером версии**.
 
